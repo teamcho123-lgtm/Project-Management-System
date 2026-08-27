@@ -1,0 +1,394 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Nunito', sans-serif;
+}
+
+body {
+    background-color: #f8fafc;
+    color: #334155;
+}
+
+.mb-navbar img {
+    margin: 0px;
+    width: 40px;
+    height: 40px;
+}
+
+.mb-navbar {
+    position: absolute;
+    right: 10px;
+    top: -20px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.user-menu {
+    position: relative;
+}
+
+.dropdown a {
+    display: block;
+    padding: 12px 20px;
+    font-size: 14px;
+    color: #475569;
+}
+
+/* --- MAIN CONTENT & CARD STYLE --- */
+.main-content {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    font-size: 28px;
+    color: #1e293b;
+    margin-bottom: 10px;
+    padding: 20px 0 0 0;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: #e2e8f0;
+    margin-bottom: 20px;
+}
+
+.welcome-text {
+    margin-bottom: 30px;
+    font-size: 16px;
+}
+
+#username-display {
+    color: #2563eb;
+    font-weight: 800;
+}
+
+/* Style cho các khối trắng (Card) */
+.card-panel {
+    background: white;
+    border-radius: 24px;
+    /* Bo tròn nhiều hơn */
+    padding: 35px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.04);
+    /* Bóng đẹp */
+    margin-bottom: 40px;
+    /* Cách nhau ra cho thoáng */
+    width: 100%;
+}
+
+.panel-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 25px;
+    border-left: 4px solid #3b82f6;
+    padding-left: 12px;
+}
+
+/* --- FORM STYLE (GRID) --- */
+/* Vì form rộng, ta chia 3 cột cho đẹp, mobile tự về 1 cột */
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    color: #64748b;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    height: 50px;
+    padding: 0 20px;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    background: #f8fafc;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input:focus {
+    border-color: #3b82f6;
+    background: white;
+    box-shadow: 0 0 4px rgba(59, 130, 246, 0.1);
+}
+
+/* Nút & Thông báo */
+.form-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.btn-create {
+    margin: 20px 0 0 0;
+    padding: 0 30px;
+    height: 50px;
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
+    transition: 0.2s;
+}
+
+.btn-create:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(37, 99, 235, 0.4);
+}
+
+.msg-success {
+    color: #16a34a;
+    font-weight: 600;
+    font-size: 14px;
+    display: none;
+}
+
+/* --- TABLE STYLE --- */
+.panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.mini-search {
+    position: relative;
+    width: 250px;
+}
+
+.mini-search input {
+    width: 100%;
+    height: 40px;
+    padding: 0 40px 0 20px;
+    border-radius: 20px;
+    border: 1px solid #e2e8f0;
+    background: #f8fafc;
+    outline: none;
+}
+
+.mini-search i {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #94a3b8;
+}
+
+.table-responsive {
+    overflow-x: auto;
+}
+
+.custom-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+.custom-table th {
+    text-align: left;
+    padding: 15px;
+    color: #475569;
+    font-size: 13px;
+    text-transform: uppercase;
+    font-weight: 700;
+    border-bottom: 2px solid #f1f5f9;
+}
+
+.custom-table td {
+    padding: 15px;
+    border-bottom: 1px solid #f1f5f9;
+    color: #334155;
+    font-weight: 500;
+    text-align: middle;
+}
+
+.custom-table tr:hover {
+    background-color: #f8fafc;
+}
+
+/* Element trong bảng */
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.avatar-mini {
+    width: 36px;
+    height: 36px;
+    background: #e2e8f0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.avatar-mini.bg-user {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.badge {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.badge-admin {
+    background: #f1f5f9;
+    color: #475569;
+}
+
+.badge-user {
+    background: #f1f5f9;
+    color: #64748b;
+}
+
+.btn-delete-sm {
+    color: #ef4444;
+    font-weight: 600;
+    font-size: 13px;
+    padding: 6px 15px;
+    background: #fef2f2;
+    border-radius: 20px;
+    transition: 0.2s;
+}
+
+.btn-delete-sm:hover {
+    background: #ef4444;
+    color: white;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* --- STYLE CHO DUYỆT BÀI VIẾT --- */
+
+/* Khoảng cách top cho card mới */
+.mt-5 {
+    margin-top: 50px;
+}
+
+/* 1. Phần hiển thị bài viết (Ảnh + Tiêu đề) */
+.post-preview {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.post-preview img {
+    width: 60px;
+    height: 60px;
+    border-radius: 10px;
+    /* Bo góc ảnh */
+    object-fit: cover;
+    border: 1px solid #e2e8f0;
+}
+
+.post-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.post-title {
+    width: 40px;
+    font-weight: 700;
+    font-size: 15px;
+    color: #334155;
+    line-height: 1.4;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+
+.post-title:hover {
+    color: #3b82f6;
+}
+
+/* Badge trạng thái "Chờ duyệt" (Màu vàng cam) */
+.badge-pending {
+    background-color: #fff7ed;
+    color: #c2410c;
+    border: 1px solid #ffedd5;
+    width: fit-content;
+    font-size: 11px;
+    padding: 2px 8px;
+}
+
+/* 3. Nút bấm hành động (Tròn) */
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.btn-icon {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    /* Tròn xoe */
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.2s ease;
+}
+
+/* Nút Duyệt (Xanh lá) */
+.btn-approve {
+    background-color: #dcfce7;
+    color: #16a34a;
+}
+
+.btn-approve:hover {
+    background-color: #16a34a;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(22, 163, 74, 0.3);
+}
+
+/* Nút Xem (Xanh dương) */
+.btn-view {
+    background-color: #e0f2fe;
+    color: #0284c7;
+}
+
+.btn-view:hover {
+    background-color: #0284c7;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Nút Từ chối/Xóa (Đỏ) */
+.btn-reject {
+    background-color: #fee2e2;
+    color: #dc2626;
+}
+
+.btn-reject:hover {
+    background-color: #dc2626;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(220, 38, 38, 0.3);
+}

@@ -1,0 +1,160 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-image: linear-gradient(rgba(170, 159, 201, 0.5), rgba(255, 240, 240, 0.7)),
+        url('nen.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: 'Nunito', sans-serif;
+}
+
+
+/* Giữa trang */
+.row {
+    margin: 40px auto;
+    display: flex;
+    justify-content: center;
+}
+
+.col {
+    width: 70%;
+    max-width: 800px;
+}
+
+/* Card */
+.card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.card-header {
+    background: linear-gradient(135deg,
+            /* Góc của gradient */
+            #72a7ca 0%,
+            /* Màu xanh nhạt nhẹ nhàng, tương tự #dbeafe */
+            #cfbdf0 50%,
+            /* Màu tím nhạt ở giữa */
+            #7bbdfc 100%
+            /* Màu hồng nhạt ở cuối */
+        );
+    color: white;
+    padding: 15px 20px;
+    font-size: 25px;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+/* Form */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #862cfc;
+}
+
+.required {
+    color: red;
+}
+
+.form-group select {
+    width: 100%;
+    height: 50px;
+    padding: 0 20px;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    background: #f8fafc;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input[type="text"],
+textarea,
+input[type="file"] {
+    width: 95%;
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 4px rgba(0, 123, 255, 0.6);
+    outline: none;
+}
+
+.note {
+    font-size: 13px;
+    color: #777;
+}
+
+/* Info box */
+.info-box {
+    background: #e7f1ff;
+    color: #00519c;
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+}
+
+/* Buttons */
+.btn {
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 15px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.btn.primary {
+    background: linear-gradient(135deg,
+            #2b4b63 0%,
+            /* Tối hơn #72a7ca */
+            #5a4a76 50%,
+            /* Tối hơn #cfbdf0 */
+            #255b86 100%
+            /* Tối hơn #7bbdfc */
+        );
+    color: white;
+    border: none;
+}
+
+.btn.primary:hover {
+    transform: scale(1.08);
+    transform: 0.5s;
+}
+
+.secondary {
+    background: #6c757d;
+    color: white;
+}
+
+.btn.secondary:hover {
+    transform: scale(1.09);
+    transform: 0.5s;
+}
+
+@media (max-width: 790px) {
+    .main-content {
+        padding: 10px;
+        width: 90%;
+    }
+
+    .col {
+        width: 90%;
+        max-width: 800px;
+    }
+}

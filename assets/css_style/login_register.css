@@ -1,0 +1,303 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-image: linear-gradient(rgba(170, 159, 201, 0.5), rgba(255, 240, 240, 0.7)),
+        url('nen.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: 'Nunito', sans-serif;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    margin: 40px 10px;
+
+}
+
+.card {
+    position: relative;
+    width: 100%;
+    transform-style: preserve-3d;
+    transition: 1000ms;
+}
+
+.card.flip {
+    transform: rotateY(180deg);
+}
+
+.card-login,
+.card-register {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px 0px 30px 0px;
+    font-size: 20px;
+    color: #8f64df;
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgb(18, 66, 133, 0.4);
+    backface-visibility: hidden;
+}
+
+.card-register {
+    transform: rotateY(180deg);
+}
+
+.card-login h1,
+.card-register h1 {
+    text-align: center;
+}
+
+label {
+    font-weight: bold;
+    margin: 25px;
+}
+
+.card-login input,
+.card-register input {
+    display: flex;
+    margin: 10px auto;
+    border-radius: 5px;
+    border: 1px solid #9a7dcf;
+    width: 70%;
+    height: 30px;
+    padding: 10px 40px 10px 60px;
+    font-size: 20px;
+}
+
+
+.card-login button,
+.card-register button {
+    display: flex;
+    justify-self: center;
+    align-items: center;
+    width: 140px;
+    height: 50px;
+    margin: 40px 0px 20px 0px;
+    border: none;
+    border-radius: 15px;
+    font-size: 23px;
+    color: rgb(255, 255, 255);
+    background: linear-gradient(135deg, #c5e7f1 0%, #bda9e2 50%, #8bbff0 100%);
+    font-family: 'Times New Roman', Times, serif;
+    padding: 10px 10px 10px 18px;
+}
+
+.card-register button {
+    padding-left: 30px;
+}
+
+.card-login button:hover,
+.card-register button:hover {
+    cursor: pointer;
+    transform: scale(1.09);
+    transition: 0.6s;
+}
+
+.remember {
+    margin: 20px;
+    width: 90%;
+    background-color: #ffffff;
+    display: flex;
+    justify-self: start;
+    align-items: center;
+}
+
+.remember input {
+    margin: 10px;
+    width: 20px;
+}
+
+.logo {
+    position: absolute;
+    width: 60px;
+    top: 20px;
+    left: 20px;
+}
+
+.card-login a,
+.card-register a {
+    display: flex;
+    justify-self: center;
+}
+
+.card-login .user-icon {
+    position: absolute;
+    width: 30px;
+    top: 156px;
+    left: 38px;
+}
+
+.card-login .pass-icon {
+    position: absolute;
+    width: 30px;
+    top: 250px;
+    left: 38px;
+}
+
+.icon-user,
+.icon-name,
+.icon-pass,
+.icon-passagain,
+.icon-email {
+    position: absolute;
+    width: 30px;
+    left: 40px;
+}
+
+.icon-name {
+    top: 154px;
+}
+
+.icon-user {
+    top: 252px;
+}
+
+.icon-pass {
+    top: 347px;
+}
+
+.icon-passagain {
+    top: 442px;
+}
+
+.icon-email {
+    top: 537px;
+}
+
+.card-login .pass-view,
+.card-login .pass-hide {
+    position: absolute;
+    width: 25px;
+    right: 40px;
+    top: 253px;
+    cursor: pointer;
+    display: block;
+}
+
+.card-login .pass-view {
+    display: none;
+}
+
+a {
+    cursor: pointer;
+    color: black;
+}
+
+a:hover {
+    color: #8b5ddf;
+}
+
+#regiserTb,
+#regiserTb1,
+#tblogin,
+#tb {
+    width: 80%;
+    height: 30%;
+    margin: 0px auto;
+    font-size: 20px;
+    color: red;
+    text-align: center;
+}
+
+#tb {
+    color: green;
+}
+
+.select-box {
+    position: relative;
+}
+
+.icon-select {
+    position: absolute;
+    width: 30px;
+    left: 40px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
+.select-auth {
+    color: #808080;
+    display: flex;
+    width: 90%;
+    margin: 10px auto;
+    border-radius: 5px;
+    border: 1px solid #9a7dcf;
+    padding: 10px 10px 10px 60px;
+    /* chừa chỗ cho icon */
+    font-size: 20px;
+    height: 50px;
+    appearance: none;
+    /* ẩn style mặc định của select */
+    background: #fff;
+}
+
+/* 🔹 Responsive cho điện thoại */
+@media (max-width: 678px) {
+
+    .card-login,
+    .card-register {
+        border-radius: 20px;
+    }
+
+    .card-login input,
+    .card-register input {
+        width: 70%;
+    }
+
+    .card-login button,
+    .card-register button {
+        width: 140px;
+        height: 40px;
+        font-size: 23px;
+        display: flex;
+        margin: 30px auto;
+    }
+
+    .remember {
+        width: 90%;
+        margin: 0;
+        background-color: #ffffff;
+        display: flex;
+        gap: 0px;
+        align-items: center;
+    }
+
+    .remember input {
+
+        width: 20px;
+        background-color: #8b5ddf;
+        padding: 10px;
+    }
+
+    .remember p {
+        margin: 0;
+        padding: 0;
+    }
+
+    #loginFlip,
+    #registerFlip {
+        text-align: end;
+        display: flex;
+        padding-left: 55px;
+    }
+
+    .icon-user,
+    .icon-name,
+    .icon-pass,
+    .icon-passagain,
+    .icon-email {
+        left: 30px;
+    }
+
+    .card-login .user-icon,
+    .card-login .pass-icon {
+        left: 29px;
+    }
+}

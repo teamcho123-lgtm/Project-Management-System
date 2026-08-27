@@ -1,0 +1,69 @@
+/* Khu vực thành viên */
+.form-container {
+    margin: 30px;
+}
+
+.members-section {
+    background-color: #f1f5f9;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px dashed #cbd5e1;
+}
+
+.member-input {
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.member-input:last-child {
+    margin-bottom: 0;
+}
+
+.member-input span {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #64748b;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.member-input input {
+    padding-left: 120px;
+    /* Chừa chỗ cho label */
+    background-color: white;
+}
+
+/* Nút Submit - Gradient giống Navbar */
+.btn-submit {
+    width: 100%;
+    padding: 16px;
+    background: linear-gradient(135deg, #72a7ca 0%, #a78bfa 100%);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 30px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 4px 15px rgba(114, 167, 202, 0.4);
+}
+
+.btn-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(114, 167, 202, 0.6);
+}
+
+.back {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    text-align: center;
+    width: 150px;
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 20px;
+    box-shadow: 0 0 8px rgba(0, 120, 215, 0.9);
+}
