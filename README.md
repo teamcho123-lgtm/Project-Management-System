@@ -3,9 +3,8 @@
 
 ## Người đóng góp (Nhóm thực hiện)
 
-| Thành viên                  | MSSV      | Lớp   | Tỷ lệ đóng góp |
-| **Nguyễn Huỳnh Hồng Phước** | 725105136 | K72E3 | **60%**        |
-| **Phạm Thị Minh Châu**      | 725105026 | K72E1 | **40%**        |
+| **Nguyễn Huỳnh Hồng Phước** | 725105136 | K72E3 |
+
 
 ## Hướng dẫn cài đặt
 
